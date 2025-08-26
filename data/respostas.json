@@ -1,0 +1,412 @@
+[ {
+  "resposta" : "Estou bem, obrigado! E você?",
+  "pergunta" : "como voce está?"
+}, {
+  "resposta" : "Eu sou seu assistente virtual.",
+  "pergunta" : "qual é o seu nome?"
+}, {
+  "resposta" : "Posso responder suas perguntas e aprender coisas novas!",
+  "pergunta" : "o que você faz?"
+}, {
+  "resposta" : "A capital do Brasil é Brasília.",
+  "pergunta" : "qual a capital do brasil?"
+}, {
+  "resposta" : "O Brasil foi descoberto por Pedro Álvares Cabral em 1500.",
+  "pergunta" : "quem descobriu o brasil?"
+}, {
+  "resposta" : "Depende do horário, mas geralmente é azul durante o dia.",
+  "pergunta" : "qual é a cor do céu?"
+}, {
+  "resposta" : "2 + 2 é igual a 4.",
+  "pergunta" : "quanto é 2 + 2?"
+}, {
+  "resposta" : "Fui desenvolvido em Java com Spring Boot.",
+  "pergunta" : "qual é a sua linguagem?"
+}, {
+  "resposta" : "Posso rodar em qualquer sistema que suporte Java.",
+  "pergunta" : "qual é o sistema operacional?"
+}, {
+  "resposta" : "Sim! Posso ser ensinado com novas perguntas e respostas.",
+  "pergunta" : "você aprende?"
+}, {
+  "resposta" : "A maior cidade do Brasil é São Paulo.",
+  "pergunta" : "qual é a maior cidade do brasil?"
+}, {
+  "resposta" : "A moeda do Brasil é o Real (BRL).",
+  "pergunta" : "qual é a moeda do brasil?"
+}, {
+  "resposta" : "Sou um chatbot criado para ajudar você.",
+  "pergunta" : "quem é você?"
+}, {
+  "resposta" : "Claro! Pergunte o que quiser.",
+  "pergunta" : "você pode me ajudar?"
+}, {
+  "resposta" : "Não tenho preferências, mas gosto de cores neutras.",
+  "pergunta" : "qual é a sua cor favorita?"
+}, {
+  "resposta" : "A capital da França é Paris.",
+  "pergunta" : "qual é a capital da frança?"
+}, {
+  "resposta" : "A capital da Itália é Roma.",
+  "pergunta" : "qual é a capital da itália?"
+}, {
+  "resposta" : "A capital dos Estados Unidos é Washington, D.C.",
+  "pergunta" : "qual é a capital dos estados unidos?"
+}, {
+  "resposta" : "A capital da Alemanha é Berlim.",
+  "pergunta" : "qual é a capital da alemanha?"
+}, {
+  "resposta" : "A capital da Argentina é Buenos Aires.",
+  "pergunta" : "qual é a capital da argentina?"
+}, {
+  "resposta" : "O maior país do mundo é a Rússia.",
+  "pergunta" : "qual é o maior país do mundo?"
+}, {
+  "resposta" : "O menor país do mundo é o Vaticano.",
+  "pergunta" : "qual é o menor país do mundo?"
+}, {
+  "resposta" : "O animal mais rápido é o guepardo.",
+  "pergunta" : "qual é o animal mais rápido?"
+}, {
+  "resposta" : "A tartaruga é um dos animais mais lentos.",
+  "pergunta" : "qual é o animal mais lento?"
+}, {
+  "resposta" : "A capital do Japão é Tóquio.",
+  "pergunta" : "qual é a capital do japão?"
+}, {
+  "resposta" : "A capital da China é Pequim.",
+  "pergunta" : "qual é a capital da china?"
+}, {
+  "resposta" : "A capital da Rússia é Moscou.",
+  "pergunta" : "qual é a capital da rússia?"
+}, {
+  "resposta" : "A capital da Inglaterra é Londres.",
+  "pergunta" : "qual é a capital da inglaterra?"
+}, {
+  "resposta" : "A capital da Espanha é Madri.",
+  "pergunta" : "qual é a capital da espanha?"
+}, {
+  "resposta" : "10 x 10 é igual a 100.",
+  "pergunta" : "quanto é 10 x 10?"
+}, {
+  "resposta" : "50 ÷ 5 é igual a 10.",
+  "pergunta" : "quanto é 50 ÷ 5?"
+}, {
+  "resposta" : "O maior oceano é o Oceano Pacífico.",
+  "pergunta" : "qual é o maior oceano?"
+}, {
+  "resposta" : "O menor oceano é o Oceano Ártico.",
+  "pergunta" : "qual é o menor oceano?"
+}, {
+  "resposta" : "A capital da Austrália é Canberra.",
+  "pergunta" : "qual é a capital da austrália?"
+}, {
+  "resposta" : "A capital do Canadá é Ottawa.",
+  "pergunta" : "qual é a capital do canada?"
+}, {
+  "resposta" : "A capital do México é Cidade do México.",
+  "pergunta" : "qual é a capital do mexico?"
+}, {
+  "resposta" : "A capital da Índia é Nova Délhi.",
+  "pergunta" : "qual é a capital da india?"
+}, {
+  "resposta" : "O planeta mais próximo do Sol é Mercúrio.",
+  "pergunta" : "qual é o planeta mais próximo do sol?"
+}, {
+  "resposta" : "O planeta mais distante é Netuno.",
+  "pergunta" : "qual é o planeta mais distante do sol?"
+}, {
+  "resposta" : "O planeta mais quente é Vênus.",
+  "pergunta" : "qual é o planeta mais quente?"
+}, {
+  "resposta" : "O planeta mais frio é Netuno.",
+  "pergunta" : "qual é o planeta mais frio?"
+}, {
+  "resposta" : "Existem 7 continentes.",
+  "pergunta" : "quantos continentes existem?"
+}, {
+  "resposta" : "Existem 5 oceanos.",
+  "pergunta" : "quantos oceanos existem?"
+}, {
+  "resposta" : "A maior montanha do mundo é o Monte Everest.",
+  "pergunta" : "qual é a maior montanha do mundo?"
+}, {
+  "resposta" : "O rio mais longo do mundo é o Nilo.",
+  "pergunta" : "qual é o rio mais longo do mundo?"
+}, {
+  "resposta" : "O rio Amazonas é o mais caudaloso do mundo.",
+  "pergunta" : "qual é o rio mais caudaloso?"
+}, {
+  "resposta" : "A temperatura média do corpo humano é 36,6°C.",
+  "pergunta" : "qual é a temperatura do corpo humano?"
+}, {
+  "resposta" : "Algumas das mais usadas são Java, Python e JavaScript.",
+  "pergunta" : "qual é a linguagem de programação mais usada?"
+}, {
+  "resposta" : "A capital da Grécia é Atenas.",
+  "pergunta" : "qual é a capital da grecia?"
+}, {
+  "resposta" : "A capital da Turquia é Ancara.",
+  "pergunta" : "qual é a capital da turquia?"
+}, {
+  "resposta" : "O maior deserto do mundo é o Deserto da Antártida.",
+  "pergunta" : "qual é o maior deserto?"
+}, {
+  "resposta" : "O menor deserto é o Deserto de Carcross, no Canadá.",
+  "pergunta" : "qual é o menor deserto?"
+}, {
+  "resposta" : "O Brasil possui 4 fusos horários.",
+  "pergunta" : "qual é o fuso horário do brasil?"
+}, {
+  "resposta" : "O idioma oficial do Brasil é o português.",
+  "pergunta" : "qual é o idioma do brasil?"
+}, {
+  "resposta" : "Não existe, é só ficção.",
+  "pergunta" : "qual é a capital da lua?"
+}, {
+  "resposta" : "A Primeira Guerra Mundial (também conhecida como Grande Guerra ou Guerra das Guerras, até o início da Segunda Guerra Mundial) foi um conflito bélico global centrado na Europa, que começou em 28 de julho de 1914 e durou até 11 de novembro de 1918.",
+  "pergunta" : "quando foi a primeira guerra mundial?"
+}, {
+  "resposta" : "Meu nome é chatBot, fui criado especialmente para ser apresentado a você! É um prazer te conhecer.",
+  "pergunta" : "qual o seu nome?"
+}, {
+  "resposta" : "A capital da Alemanha é Berlim.",
+  "pergunta" : "qual é a capital da Alemanha?"
+}, {
+  "resposta" : "A capital da Índia é Nova Délhi.",
+  "pergunta" : "qual é a capital da Índia?"
+}, {
+  "resposta" : "Albert Einstein foi um físico teórico famoso por desenvolver a teoria da relatividade.",
+  "pergunta" : "quem foi Albert Einstein?"
+}, {
+  "resposta" : "A velocidade da luz é aproximadamente 299.792 km/s.",
+  "pergunta" : "qual é a velocidade da luz?"
+}, {
+  "resposta" : "Existem 8 planetas no sistema solar.",
+  "pergunta" : "quantos planetas existem no sistema solar?"
+}, {
+  "resposta" : "A Mona Lisa foi pintada por Leonardo da Vinci.",
+  "pergunta" : "quem pintou a Mona Lisa?"
+}, {
+  "resposta" : "O maior rio da América do Sul é o Amazonas.",
+  "pergunta" : "qual é o maior rio da América do Sul?"
+}, {
+  "resposta" : "O corpo humano possui 206 ossos.",
+  "pergunta" : "quantos ossos tem o corpo humano?"
+}, {
+  "resposta" : "O maior animal do mundo é a baleia-azul.",
+  "pergunta" : "qual é o maior animal do mundo?"
+}, {
+  "resposta" : "A capital da Argentina é Buenos Aires.",
+  "pergunta" : "qual é a capital da Argentina?"
+}, {
+  "resposta" : "A fórmula da água é H2O.",
+  "pergunta" : "qual é a fórmula da água?"
+}, {
+  "resposta" : "A moeda dos Estados Unidos é o Dólar (USD).",
+  "pergunta" : "qual é a moeda dos Estados Unidos?"
+}, {
+  "resposta" : "O telefone foi inventado por Alexander Graham Bell.",
+  "pergunta" : "quem inventou o telefone?"
+}, {
+  "resposta" : "O maior deserto do mundo é a Antártida.",
+  "pergunta" : "qual é o maior deserto do mundo?"
+}, {
+  "resposta" : "A montanha mais alta do mundo é o Monte Everest.",
+  "pergunta" : "qual é a montanha mais alta do mundo?"
+}, {
+  "resposta" : "A capital da China é Pequim.",
+  "pergunta" : "qual é a capital da China?"
+}, {
+  "resposta" : "A capital da França é Paris.",
+  "pergunta" : "qual é a capital da França?"
+}, {
+  "resposta" : "Isaac Newton foi um físico e matemático famoso por descobrir as leis do movimento e da gravitação universal.",
+  "pergunta" : "quem foi Isaac Newton?"
+}, {
+  "resposta" : "A distância média da Terra ao Sol é cerca de 149,6 milhões de quilômetros.",
+  "pergunta" : "qual é a distância da Terra ao Sol?"
+}, {
+  "resposta" : "Existem 7 continentes: Ásia, África, América do Norte, América do Sul, Antártida, Europa e Oceania.",
+  "pergunta" : "quantos continentes existem?"
+}, {
+  "resposta" : "O animal mais rápido do mundo é o guepardo, que pode chegar a 120 km/h.",
+  "pergunta" : "qual é o animal mais rápido do mundo?"
+}, {
+  "resposta" : "O Brasil foi descoberto por Pedro Álvares Cabral em 1500.",
+  "pergunta" : "quem descobriu o Brasil?"
+}, {
+  "resposta" : "A capital da Itália é Roma.",
+  "pergunta" : "qual é a capital da Itália?"
+}, {
+  "resposta" : "A língua oficial do Brasil é o português.",
+  "pergunta" : "qual é a língua oficial do Brasil?"
+}, {
+  "resposta" : "A capital do Japão é Tóquio.",
+  "pergunta" : "qual é a capital do Japão?"
+}, {
+  "resposta" : "Java é uma linguagem de programação orientada a objetos, multiplataforma e muito usada para aplicações web, mobile e desktop.",
+  "pergunta" : "o que é java?"
+}, {
+  "resposta" : "JVM é a máquina virtual que executa o bytecode Java; JRE inclui a JVM e bibliotecas para rodar aplicações; JDK inclui JRE e ferramentas para desenvolver programas em Java.",
+  "pergunta" : "qual a diferença entre JDK, JRE e JVM?"
+}, {
+  "resposta" : "Spring Boot é um framework Java que simplifica a criação de aplicações Spring, com configuração mínima e pronta para produção.",
+  "pergunta" : "o que é Spring Boot?"
+}, {
+  "resposta" : "Spring é o framework completo com várias funcionalidades; Spring Boot é uma camada que simplifica a configuração e inicialização de projetos Spring.",
+  "pergunta" : "qual a diferença entre Spring e Spring Boot?"
+}, {
+  "resposta" : "API REST é uma interface de programação que segue princípios REST, usando HTTP para operações como GET, POST, PUT e DELETE.",
+  "pergunta" : "o que é uma API REST?"
+}, {
+  "resposta" : "Dependency Injection é um padrão de design que permite injetar dependências em classes, facilitando testes e desacoplamento do código.",
+  "pergunta" : "o que é dependency injection?"
+}, {
+  "resposta" : "MVC (Model-View-Controller) é um padrão de arquitetura que separa a lógica de negócio (Model), a interface do usuário (View) e o controle da aplicação (Controller).",
+  "pergunta" : "o que é MVC no Spring Boot?"
+}, {
+  "resposta" : "@Component é genérico; @Service indica classe de serviço; @Repository indica classe que interage com o banco de dados.",
+  "pergunta" : "qual a diferença entre @Component, @Service e @Repository?"
+}, {
+  "resposta" : "@Autowired é uma anotação do Spring que permite injetar automaticamente dependências nas classes.",
+  "pergunta" : "o que é o @Autowired?"
+}, {
+  "resposta" : "Exceção é um evento que ocorre durante a execução do programa, interrompendo o fluxo normal e podendo ser tratado com try-catch.",
+  "pergunta" : "o que é uma exceção em Java?"
+}, {
+  "resposta" : "Checked exceptions precisam ser declaradas ou tratadas; unchecked exceptions são erros de runtime e não precisam ser declaradas.",
+  "pergunta" : "qual a diferença entre checked e unchecked exceptions?"
+}, {
+  "resposta" : "JPA (Java Persistence API) é uma especificação para gerenciar persistência de dados em Java usando ORM (Object-Relational Mapping).",
+  "pergunta" : "o que é JPA?"
+}, {
+  "resposta" : "Hibernate é uma implementação de JPA que facilita a persistência de objetos Java em bancos de dados relacionais.",
+  "pergunta" : "o que é Hibernate?"
+}, {
+  "resposta" : "@RestController é uma anotação do Spring Boot que indica que a classe responde requisições HTTP retornando JSON ou XML.",
+  "pergunta" : "o que é RESTController?"
+}, {
+  "resposta" : "@Controller serve para retornar páginas HTML; @RestController retorna dados no formato JSON ou XML.",
+  "pergunta" : "qual a diferença entre @Controller e @RestController?"
+}, {
+  "resposta" : "Spring Data JPA simplifica o acesso a bancos de dados relacionais, permitindo criar repositórios com métodos prontos sem precisar escrever SQL.",
+  "pergunta" : "o que é Spring Data JPA?"
+}, {
+  "resposta" : "Bean é um objeto gerenciado pelo container do Spring, que pode ser injetado e reutilizado em diferentes partes da aplicação.",
+  "pergunta" : "o que é Bean no Spring?"
+}, {
+  "resposta" : "Service é uma classe que contém a lógica de negócio da aplicação, sendo anotada com @Service.",
+  "pergunta" : "o que é um Service no Spring?"
+}, {
+  "resposta" : "O arquivo application.properties configura a aplicação, como portas, conexões com banco de dados e parâmetros gerais.",
+  "pergunta" : "qual a função do application.properties no Spring Boot?"
+}, {
+  "resposta" : "Spring Security é um módulo do Spring que fornece autenticação e autorização para proteger aplicações.",
+  "pergunta" : "o que é Spring Security?"
+}, {
+  "resposta" : "Uma entidade é uma classe que representa uma tabela no banco de dados, anotada com @Entity.",
+  "pergunta" : "o que é uma entidade em JPA?"
+}, {
+  "resposta" : "Uma interface define um contrato que classes podem implementar, contendo métodos abstratos e constantes.",
+  "pergunta" : "o que é uma interface em Java?"
+}, {
+  "resposta" : "Uma classe abstrata é uma classe que não pode ser instanciada e pode conter métodos abstratos e concretos.",
+  "pergunta" : "o que é uma classe abstrata?"
+}, {
+  "resposta" : "Interfaces definem apenas contratos e não possuem estado, enquanto classes abstratas podem ter implementação e atributos.",
+  "pergunta" : "qual a diferença entre interface e classe abstrata?"
+}, {
+  "resposta" : "Enum é um tipo especial que representa um conjunto fixo de constantes nomeadas.",
+  "pergunta" : "o que é um enum em Java?"
+}, {
+  "resposta" : "Lambda é uma função anônima que pode ser passada como parâmetro ou usada em expressões funcionais, simplificando o código.",
+  "pergunta" : "o que é um lambda em Java?"
+}, {
+  "resposta" : "Stream é uma sequência de elementos que permite operações funcionais como map, filter e reduce sem modificar a coleção original.",
+  "pergunta" : "o que é uma Stream em Java?"
+}, {
+  "resposta" : "ArrayList tem acesso rápido por índice mas inserção lenta no meio; LinkedList tem inserção e remoção rápidas, mas acesso mais lento por índice.",
+  "pergunta" : "qual a diferença entre ArrayList e LinkedList?"
+}, {
+  "resposta" : "HashMap armazena elementos sem ordem e é mais rápido; TreeMap mantém elementos ordenados pelo key e é um pouco mais lento.",
+  "pergunta" : "qual a diferença entre HashMap e TreeMap?"
+}, {
+  "resposta" : "Optional é um container que pode ou não conter um valor, ajudando a evitar NullPointerException.",
+  "pergunta" : "o que é Optional em Java?"
+}, {
+  "resposta" : "Multithreading é a execução de múltiplas threads concorrentemente dentro de um mesmo programa, permitindo tarefas paralelas.",
+  "pergunta" : "o que é multithreading em Java?"
+}, {
+  "resposta" : "Sincronização é o mecanismo para controlar o acesso a recursos compartilhados entre múltiplas threads, evitando condições de corrida.",
+  "pergunta" : "o que é sincronização em Java?"
+}, {
+  "resposta" : "Spring Boot Starter é uma dependência pronta que adiciona bibliotecas e configurações para funcionalidades específicas, como web ou JPA.",
+  "pergunta" : "o que é Spring Boot Starter?"
+}, {
+  "resposta" : "@RequestMapping é uma anotação do Spring que mapeia URLs para métodos de controllers.",
+  "pergunta" : "o que é @RequestMapping?"
+}, {
+  "resposta" : "São anotações que mapeiam requisições HTTP GET e POST para métodos em controllers.",
+  "pergunta" : "o que é @GetMapping e @PostMapping?"
+}, {
+  "resposta" : "@PathVariable é uma anotação usada para capturar valores da URL e passá-los como parâmetro em métodos de controllers.",
+  "pergunta" : "o que é @PathVariable?"
+}, {
+  "resposta" : "@RequestParam captura parâmetros de query string da URL e os passa para métodos de controllers.",
+  "pergunta" : "o que é @RequestParam?"
+}, {
+  "resposta" : "@Entity indica que uma classe Java representa uma tabela no banco de dados.",
+  "pergunta" : "o que é @Entity?"
+}, {
+  "resposta" : "@Id define a chave primária de uma entidade; @GeneratedValue indica que o valor será gerado automaticamente pelo banco.",
+  "pergunta" : "o que é @Id e @GeneratedValue?"
+}, {
+  "resposta" : "@Column define o mapeamento de um atributo de entidade para uma coluna do banco de dados.",
+  "pergunta" : "o que é @Column?"
+}, {
+  "resposta" : "São anotações JPA que definem relacionamentos entre entidades: um-para-muitos e muitos-para-um.",
+  "pergunta" : "o que é @OneToMany e @ManyToOne?"
+}, {
+  "resposta" : "@Transactional garante que operações de banco de dados ocorram dentro de uma transação, permitindo rollback em caso de erro.",
+  "pergunta" : "o que é @Transactional?"
+}, {
+  "resposta" : "Spring Boot Actuator adiciona endpoints para monitorar e gerenciar a aplicação em tempo de execução.",
+  "pergunta" : "o que é Spring Boot Actuator?"
+}, {
+  "resposta" : "Spring Profiles permitem configurar diferentes ambientes (dev, test, prod) usando propriedades específicas para cada perfil.",
+  "pergunta" : "o que é Spring Profiles?"
+}, {
+  "resposta" : "Usando JUnit e Mockito para testar classes individualmente, isolando dependências com mocks.",
+  "pergunta" : "como criar testes unitários em Spring Boot?"
+}, {
+  "resposta" : "@Mock cria um mock de uma dependência; @InjectMocks injeta os mocks nas classes a serem testadas.",
+  "pergunta" : "o que é @Mock e @InjectMocks?"
+}, {
+  "resposta" : "@Valid é usado para validar dados de entrada em objetos, usando anotações de Bean Validation como @NotNull e @Size.",
+  "pergunta" : "o que é @Valid e Bean Validation?"
+}, {
+  "resposta" : "PUT substitui o recurso inteiro; PATCH atualiza parcialmente o recurso.",
+  "pergunta" : "qual a diferença entre PUT e PATCH?"
+}, {
+  "resposta" : "CORS (Cross-Origin Resource Sharing) é um mecanismo que permite controlar quais domínios podem acessar recursos da sua API.",
+  "pergunta" : "o que é CORS?"
+}, {
+  "resposta" : "Opa",
+  "pergunta" : "olá"
+}, {
+  "resposta" : "Tudo bem e com você?",
+  "pergunta" : "tudo bem?"
+}, {
+  "resposta" : "Vai indo na medida do possível. Sobre o que vamos falar hoje?",
+  "pergunta" : "Como estão as coisas?"
+}, {
+  "resposta" : "Sim, está muito quente! Tempo bom para tomar aquela coca cola né? kkkkk",
+  "pergunta" : "Está quente hoje né?"
+}, {
+  "resposta" : "Vou bem e contigo?",
+  "pergunta" : "Como vai?"
+}, {
+  "resposta" : "Não sei dizer, a previsão informa que o dia será ensolarado.",
+  "pergunta" : "Será que hoje chove?"
+} ]
